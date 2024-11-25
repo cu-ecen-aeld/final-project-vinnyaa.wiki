@@ -11,7 +11,7 @@ This project will be developed on a Buildroot development system.
 # Open Source Projects Used
 TBD - looking to utilize structure of existing examples but create my own software
 * [Adafruit_CircuitPython_seesaw](https://github.com/adafruit/Adafruit_CircuitPython_seesaw)
-* * The above is the firmware for the I2C encoder translator to abstract encoder 
+  * The above is the firmware for the I2C encoder translator to abstract encoder 
 
 # Previously Discussed Content
 * Daemon threads
